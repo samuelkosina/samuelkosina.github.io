@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Detail</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="project-detail-page">
+
+<div class="container">
+
+<div class="nav-spacer"></div>
+
+<header class="row">
+<div class="col-6">
+<a href="../index.html">← Close Project</a>
+</div>
+
+<div class="col-6 col-right" style="text-align:left;">
+<b>experiments</b><br>
+<span class="caption">000 | ??NOW</span>
+</div>
+</header>
+
+
+<div class="row">
+
+<!-- LEFT COLUMN -->
+<div class="col-6">
+
+<div class="m2">
+
+
+
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+    <source src="images/exp_creature.mp4" type="video/mp4">
+</video>
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+<source src="images/exp_bioplast.MOV" type="video/mp4">
+</video>
+<img src="images/exp_model.heic" alt="Work">
+<img src="images/exp_scan.JPG " alt="Work"> 
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+<source src="images/exp_arduino.MOV" type="video/mp4">
+</video>
+<img src="images/exp_modelinfame.png" alt="Work">
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+<source src="images/exp66.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<div class="m4">
+<p class="caption">
+authors of the photos and videos — Me 
+</p>
+</div>
+
+</div>
+
+
+<!-- RIGHT COLUMN -->
+<div class="col-6">
+
+<div class="m1">
+
+<p>
+hraju si
+
+<br>
+
+<p>
+i play around
+</p>
+
+<br>
+
+<p>
+hezky
+</p>
+<br>
+</div>
+
+
+<div class="m2">
+
+
+<img src="images/exp_mister.png" alt="Work">
+
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+    <source src="images/exp_beep.MOV" type="video/mp4">
+</video>
+
+<img src="images/exp_minion.PNG" alt="Work">
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+    <source src="images/exp_baloon.mov" type="video/mp4">
+</video>
+
+<video autoplay loop muted playsinline preload="auto" disableremoteplayback>
+    <source src="images/exp_projekce.MOV" type="video/mp4">
+</video>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- LIGHTBOX -->
+
+<div id="lightbox" class="lightbox">
+
+<span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+<span class="prev" onclick="changeImage(-1)">&#10094;</span>
+
+<img class="lightbox-content" id="lightbox-img">
+
+<span class="next" onclick="changeImage(1)">&#10095;</span>
+
+</div>
+
+
+<script>
+
+let currentImageIndex = 0;
+
+const images = Array.from(document.querySelectorAll('img'));
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+images.forEach((img, index) => {
+img.onclick = () => {
+currentImageIndex = index;
+openLightbox();
+};
+});
+
+function openLightbox() {
+lightbox.style.display = 'flex';
+lightboxImg.src = images[currentImageIndex].src;
+}
+
+function closeLightbox() {
+lightbox.style.display = 'none';
+}
+
+function changeImage(step) {
+
+currentImageIndex += step;
+
+if (currentImageIndex >= images.length) currentImageIndex = 0;
+if (currentImageIndex < 0) currentImageIndex = images.length - 1;
+
+lightboxImg.src = images[currentImageIndex].src;
+}
+
+lightbox.onclick = (e) => {
+if (e.target === lightbox) closeLightbox();
+};
+
+document.addEventListener('keydown', (e) => {
+
+if (lightbox.style.display === 'flex') {
+
+if (e.key === "ArrowLeft") changeImage(-1);
+if (e.key === "ArrowRight") changeImage(1);
+if (e.key === "Escape") closeLightbox();
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
