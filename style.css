@@ -195,13 +195,60 @@ header.header a:nth-child(3), .header-content a:nth-child(3) { justify-self: end
 
 /* --- MOBILNÍ VERZE (RESPONZIVITA) --- */
 @media (max-width: 768px) {
-    
+    .header-content {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: start;
+        row-gap: 0.25rem;
+        padding: 0 1rem;
+        font-size: 0.9rem;
+    }
+
+    .header-content .nav-left {
+        grid-column: 1;
+        grid-row: 1;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.1rem;
+    }
+
+    .header-content .nav-left a,
+    .header-content .nav-center,
+    .header-content .nav-lang {
+        white-space: nowrap;
+    }
+
+    .header-content .nav-left .nav-sep {
+        display: none;
+    }
+
+    .header-content .nav-center {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
+        align-self: start;
+    }
+
+    .header-content .nav-lang {
+        grid-column: 3;
+        grid-row: 1;
+        justify-self: end;
+        align-self: start;
+    }
+
+    .header-line {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-left: -1rem;
+        margin-right: -1rem;
+    }
+
     body.index-page { overflow-y: auto !important; height: auto !important; }
     body.index-page .main-layout { height: auto; }
     .dual-scroll-container { display: grid; grid-template-columns: 1fr; height: auto; overflow: visible; }
     .scroll-column { display: contents; }
     
-/* 1. Cars... */
+    /* 1. Cars... */
     .scroll-column:first-child .project-item:nth-child(1) { order: 1; }
 
     /* 2. Palimpsest */
