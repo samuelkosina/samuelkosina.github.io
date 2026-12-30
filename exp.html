@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Project Detail</title>
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body class="project-detail-page">
@@ -14,14 +14,20 @@
 <div class="nav-spacer"></div>
 
 <header class="row">
-<div class="col-6">
-<a href="../index.html">← Close Project</a>
-</div>
-
-<div class="col-6 col-right" style="text-align:left;">
-<b>experiments</b><br>
-<span class="caption">000 | ??NOW</span>
-</div>
+    <div class="col-6">
+        <a href="index.html">← Close Project</a>
+    </div>
+    <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+        <div style="text-align: left;">
+            <b>experiments</b><br>
+            <span class="caption">000 | ??NOW</span>
+        </div>
+        <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+            <a href="CZ/czexp.html">CZ</a>
+            <span class="nav-sep">/</span>
+            <strong>EN</strong>
+        </div>
+    </div>
 </header>
 
 
@@ -39,7 +45,7 @@
 <source src="images/exp_bioplast.MOV" type="video/mp4">
 </video>
 <img src="images/infamekridla2.png" alt="Work">
-<img src="images/exp_scan.JPG " alt="Work"> 
+<img src="images/exp_scan.JPG" alt="Work"> 
 <video autoplay loop muted playsinline preload="auto" disableremoteplayback>
 <source src="images/exp_arduino.MOV" type="video/mp4">
 </video>
@@ -70,7 +76,7 @@ I like to experiment, play around with things and explore different media, mater
 
 <br>
 
-<p>
+</p><p>
 
 </p>
 
@@ -120,7 +126,7 @@ I like to experiment, play around with things and explore different media, mater
 <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
 <span class="prev" onclick="changeImage(-1)">&#10094;</span>
 
-<img class="lightbox-content" id="lightbox-img">
+<img class="lightbox-content" id="lightbox-img" alt="Enlarged project image">
 
 <span class="next" onclick="changeImage(1)">&#10095;</span>
 

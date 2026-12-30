@@ -5,16 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Detail</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body class="project-detail-page">
     <div class="container">
         <div class="nav-spacer"></div> 
 
         <header class="row">
-            <div class="col-6"><a href="../index.html">← Close Project</a></div>
-            <div class="col-6 col-right" style="text-align: left;"> <b> Cars are residents. People are visitors. Space must follow.</b> <br>
-                <span class="caption">001 | 2025</span>
+            <div class="col-6"><a href="index.html">← Close Project</a></div>
+
+            <!-- ZMĚNĚNO: přidán flex, aby byl přepínač vpravo -->
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b> Cars are residents. People are visitors. Space must follow.</b> <br>
+                    <span class="caption">001 | 2025</span>
+                </div>
+
+                <!-- PŘIDÁNO: přepínač CZ / EN -->
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <a href="CZ/czPROJECTPLANYRKA.html">CZ</a>
+                    <span class="nav-sep">/</span>
+                    <strong>EN</strong>
+                </div>
             </div>
         </header>
 
@@ -62,7 +74,7 @@
 </div>
         <p>
             <br>
-<div class="m3">
+</p><div class="m3">
             <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; margin-top: 20px;">
     <iframe 
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
@@ -85,19 +97,19 @@ translating its themes into a physical form.</p>
    
    <em>
             Based on this work, I developed and participated in workshops that translate the critical observations into temporary architectural interventions and alternative forms of occupation.
-        </em>    
+        </em>  
+         
         <br> 
         <a href="PLANYRKAworkshop.html" class="project-link">PROJECT 1</a>
-</p>
 </div>
     </div>
 </div>
         </div>
-    </div>
+    
    <div id="lightbox" class="lightbox">
     <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
     <span class="prev" onclick="changeImage(-1)">&#10094;</span>
-    <img class="lightbox-content" id="lightbox-img">
+    <img class="lightbox-content" id="lightbox-img" alt="Enlarged project image">
     <span class="next" onclick="changeImage(1)">&#10095;</span>
 </div>
 
@@ -147,9 +159,5 @@ translating its themes into a physical form.</p>
         }
     });
 </script>
-</body>
-</html>
-        </div>
-    </div>
 </body>
 </html>

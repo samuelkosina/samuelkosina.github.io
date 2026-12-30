@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail projektu – Artificial Entities</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+    <div class="container">
+        <div class="nav-spacer"></div> 
+        
+<header class="row">
+            <div class="col-6"><a href="czindex.html">← Zavřít projekt</a></div>
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b>Artificial Entities</b><br>
+                    <span class="caption">001.6 | PROBÍHÁ</span>
+                </div>
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <strong>CZ</strong>
+                    <span class="nav-sep">/</span>
+                    <a href="../artificialentities.html">EN</a>
+                </div>
+            </div>
+        </header>
+
+       <div class="row">
+    <div class="col-6">
+       <div class="m2">
+       <img src="../images/exp_minion.PNG" alt="Dokumentace projektu Artificial Entities">
+          <img src="../images/exp_minion2.PNG" alt="Dokumentace projektu Artificial Entities">
+          <img src="../images/exp_minion3.PNG" alt="Dokumentace projektu Artificial Entities">
+
+
+              </div>
+     <div class="m4">
+        <p class="caption">2026<br>Autor: Samuel Kosina</p> <br>
+    </div>
+</div>
+    <div class="col-6">
+        <div class="m1">
+       
+      <p>
+    
+
+<br>
+</p><p>
+    <B>V jakém okamžiku přestáváme stroj vnímat jako objekt a začínáme ho vnímat jako další bytost?
+</B>
+    <br><br>
+    Tento rozpracovaný projekt zkoumá proměňující se vztah člověka a strojů se zaměřením na umělý život, lidské vnímání a naši rostoucí závislost na technologiích. Čím více stroje dokážou reagovat, chovat se nepředvídatelně a napodobovat emoce a osobnost, tím méně zřetelná je hranice mezi nástrojem a samostatnou entitou.
+    <br><br>
+    Jsme však ochotni přijmout stroje jako nezávislé bytosti pouze za předpokladu, že zůstanou užitečné a poslušné? <b>Možná je prvním projevem nezávislosti právě neposlušnost.</b>
+    <br><br>
+    K projektu chci přistoupit prostřednictvím kinetických umělých těl, neznámých forem pohybu a interakcí mezi člověkem a strojem.
+</p>
+<br><br>
+</div>
+        <p>
+            <br>
+</p><div class="m3">
+    
+        <br>
+            
+        <br>
+        <img src="../images/exp_creature.gif" alt="Dokumentace projektu Artificial Entities">
+               <img src="../images/exp_mister.png" alt="Dokumentace projektu Artificial Entities">
+              <img src="../images/exp_model.heic" alt="Dokumentace projektu Artificial Entities">
+             
+
+      
+
+   
+
+</div>
+    </div>
+</div>
+        </div>
+    
+   <div id="lightbox" class="lightbox">
+    <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+    <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Zvětšený obrázek projektu">
+    <span class="next" onclick="changeImage(1)">&#10095;</span>
+</div>
+
+<script>
+    let currentImageIndex = 0;
+    const images = Array.from(document.querySelectorAll('.col-6 img'));
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    // Otevření lightboxu na konkrétním obrázku
+    images.forEach((img, index) => {
+        img.onclick = () => {
+            currentImageIndex = index;
+            openLightbox();
+        };
+    });
+
+    function openLightbox() {
+        lightbox.style.display = 'flex';
+        lightboxImg.src = images[currentImageIndex].src;
+    }
+
+    function closeLightbox() {
+        lightbox.style.display = 'none';
+    }
+
+    function changeImage(step) {
+        currentImageIndex += step;
+        // Loop: pokud jsme na konci, jdi na začátek a naopak
+        if (currentImageIndex >= images.length) currentImageIndex = 0;
+        if (currentImageIndex < 0) currentImageIndex = images.length - 1;
+        
+        lightboxImg.src = images[currentImageIndex].src;
+    }
+
+    // Zavření kliknutím mimo obrázek
+    lightbox.onclick = (e) => {
+        if (e.target === lightbox) closeLightbox();
+    };
+
+    // Podpora klávesnice (šipky a Esc)
+    document.addEventListener('keydown', (e) => {
+        if (lightbox.style.display === 'flex') {
+            if (e.key === "ArrowLeft") changeImage(-1);
+            if (e.key === "ArrowRight") changeImage(1);
+            if (e.key === "Escape") closeLightbox();
+        }
+    });
+</script>
+<!-- přidej to sem do textové části projektu Artificial Entities -->
+</body>
+</html>

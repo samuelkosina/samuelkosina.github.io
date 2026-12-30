@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail projektu – Workshops - PLANYRKA</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+    <div class="container">
+        <div class="nav-spacer"></div> 
+
+        <header class="row">
+            <div class="col-6"><a href="czindex.html">← Zavřít projekt</a></div>
+
+            <!-- ZMĚNĚNO: přidán flex, aby byl přepínač vpravo -->
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b>Workshops - PLANYRKA</b> <br>
+                    <span class="caption">001.5 | 2026</span>
+                </div>
+
+                <!-- PŘIDÁNO: přepínač CZ / EN -->
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <strong>CZ</strong>
+                    <span class="nav-sep">/</span>
+                    <a href="../PLANYRKAworkshop.html">EN</a>
+                </div>
+            </div>
+        </header>
+
+       <div class="row">
+    <div class="col-6">
+       <div class="m2">
+       
+          <img src="../images/planyrkaworkshop_muj.JPG" alt="Dokumentace workshopu na Planýrce">
+      
+              <img src="../images/planyrkaworkshop_muj2.JPG" alt="Dokumentace workshopu na Planýrce">
+
+              <img src="../images/planyrkaworkshop.JPG" alt="Dokumentace workshopu na Planýrce">
+      
+              <img src="../images/planyrkaworkshop3.JPG" alt="Dokumentace workshopu na Planýrce">
+
+              <img src="../images/planyrkaworkshop2.MOV" alt="Dokumentace workshopu na Planýrce">
+
+              </div>
+     <div class="m4">
+        <p class="caption">2026<br> Projekt vznikl pod vedením MgA. Marka Hlavičky a Ing. arch. Kateřiny Singer. </p> <br>
+    </div>
+</div>
+    <div class="col-6">
+        <div class="m1">
+        <br>
+      <p>
+    Planýrka je opomíjené městské území na západě Brna, kde divoká městská příroda koexistuje s infrastrukturou a rozsáhlými parkovacími plochami. Projekt se snaží proměnit způsob, jakým je toto území vnímáno a využíváno. Prostřednictvím dočasných architektonických zásahů a alternativních forem užívání odhaluje jeho skryté ekologické a sociální kvality. Zkoumá, jak lze prostor ovládaný automobily navrátit lidem a místním komunitám.
+</p>
+
+<br>
+
+<p>
+    <B>Situacionistický workshop</B>
+    <br>
+    
+
+Společně s historikem umění Matějem Murínem jsem spoluorganizoval workshop, který zkoumal Planýrku jako městský ekosystém prostřednictvím situacionistických postupů. Pomocí dérive (volného bloudění), détournement (přetváření významu) a kolektivního pozorování jsme hledali alternativní způsoby prožívání a přivlastňování si místa.
+<br>
+<br>
+<B>Mobilní kuchyně & společná večeře</B>
+<br>
+Podílel jsem se také na projektu mobilní kuchyně a společné večeře na Planýrce. Tento zásah, pojímající architekturu jako událost, proměnil zanedbaný prostor v dočasné místo pro vaření, setkávání a sdílení.
+</p>
+</div>
+        <p>
+            <br>
+</p><div class="m3">
+     <img src="../images/planyrkaworkshop.MOV" alt="Dokumentace workshopu na Planýrce">
+        <br>
+            
+        <br>
+              <img src="../images/planyrkaworkshop4.JPG" alt="Dokumentace workshopu na Planýrce">
+              <img src="../images/planyrkaworkshop1.JPG" alt="Dokumentace workshopu na Planýrce">
+
+      
+
+   
+
+</div>
+    </div>
+</div>
+        </div>
+    
+   <div id="lightbox" class="lightbox">
+    <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+    <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Zvětšený obrázek projektu">
+    <span class="next" onclick="changeImage(1)">&#10095;</span>
+</div>
+
+<script>
+    let currentImageIndex = 0;
+    const images = Array.from(document.querySelectorAll('.col-6 img'));
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    // Otevření lightboxu na konkrétním obrázku
+    images.forEach((img, index) => {
+        img.onclick = () => {
+            currentImageIndex = index;
+            openLightbox();
+        };
+    });
+
+    function openLightbox() {
+        lightbox.style.display = 'flex';
+        lightboxImg.src = images[currentImageIndex].src;
+    }
+
+    function closeLightbox() {
+        lightbox.style.display = 'none';
+    }
+
+    function changeImage(step) {
+        currentImageIndex += step;
+        // Loop: pokud jsme na konci, jdi na začátek a naopak
+        if (currentImageIndex >= images.length) currentImageIndex = 0;
+        if (currentImageIndex < 0) currentImageIndex = images.length - 1;
+        
+        lightboxImg.src = images[currentImageIndex].src;
+    }
+
+    // Zavření kliknutím mimo obrázek
+    lightbox.onclick = (e) => {
+        if (e.target === lightbox) closeLightbox();
+    };
+
+    // Podpora klávesnice (šipky a Esc)
+    document.addEventListener('keydown', (e) => {
+        if (lightbox.style.display === 'flex') {
+            if (e.key === "ArrowLeft") changeImage(-1);
+            if (e.key === "ArrowRight") changeImage(1);
+            if (e.key === "Escape") closeLightbox();
+        }
+    });
+</script>
+</body>
+</html>

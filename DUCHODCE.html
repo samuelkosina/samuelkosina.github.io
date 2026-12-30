@@ -5,16 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Detail - DUCHODCE</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body class="project-detail-page">
     <div class="container">
         <div class="nav-spacer"></div> 
 
-        <header class="row">
-            <div class="col-6"><a href="../index.html">← Close Project</a></div>
-            <div class="col-6 col-right" style="text-align: left;"> <b>Home, not a Home</b><br>
-                <span class="caption">003 | 2024</span>
+<header class="row">
+            <div class="col-6"><a href="index.html">← Close Project</a></div>
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b>Home, not a Home</b><br>
+                    <span class="caption">003 | 2024</span>
+                </div>
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <a href="CZ/czDUCHODCE.html">CZ</a>
+                    <span class="nav-sep">/</span>
+                    <strong>EN</strong>
+                </div>
             </div>
         </header>
 
@@ -78,11 +86,11 @@
     </div>
 </div>
         </div>
-    </div>
+    
    <div id="lightbox" class="lightbox">
     <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
     <span class="prev" onclick="changeImage(-1)">&#10094;</span>
-    <img class="lightbox-content" id="lightbox-img">
+    <img class="lightbox-content" id="lightbox-img" alt="Enlarged project image">
     <span class="next" onclick="changeImage(1)">&#10095;</span>
 </div>
 
@@ -132,9 +140,5 @@
         }
     });
 </script>
-</body>
-</html>
-        </div>
-    </div>
 </body>
 </html>

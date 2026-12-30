@@ -5,16 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Detail - Urban Forensics</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body class="project-detail-page">
     <div class="container">
         <div class="nav-spacer"></div> 
 
-        <header class="row">
-            <div class="col-6"><a href="../index.html">← Close Project</a></div>
-            <div class="col-6 col-right" style="text-align: left;"> <b>Urban Forensics</b><br>
-                <span class="caption">004 | 2025</span>
+ <header class="row">
+            <div class="col-6"><a href="index.html">← Close Project</a></div>
+
+            <!-- ZMĚNĚNO: přidán flex, aby byl přepínač vpravo -->
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b>Urban Forensics</b><br>
+                    <span class="caption">004 | 2025</span>
+                </div>
+
+                <!-- PŘIDÁNO: přepínač CZ / EN -->
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <a href="CZ/czCHALK.html">CZ</a>
+                    <span class="nav-sep">/</span>
+                    <strong>EN</strong>
+                </div>
             </div>
         </header>
 
@@ -53,11 +65,11 @@ The work operates in the gap between disappearance and presence: the objects are
     </div>
 </div>
         </div>
-    </div>
+    
    <div id="lightbox" class="lightbox">
     <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
     <span class="prev" onclick="changeImage(-1)">&#10094;</span>
-    <img class="lightbox-content" id="lightbox-img">
+    <img class="lightbox-content" id="lightbox-img" alt="Enlarged project image">
     <span class="next" onclick="changeImage(1)">&#10095;</span>
 </div>
 
@@ -107,9 +119,5 @@ The work operates in the gap between disappearance and presence: the objects are
         }
     });
 </script>
-</body>
-</html>
-        </div>
-    </div>
 </body>
 </html>

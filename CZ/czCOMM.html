@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail projektu – Spontaneous Community</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+    <div class="container">
+        <div class="nav-spacer"></div> 
+
+        <header class="row">
+            <div class="col-6"><a href="czindex.html">← Zavřít projekt</a></div>
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b>Spontaneous Community</b><br>
+                    <span class="caption">007 | 2024</span>
+                </div>
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <strong>CZ</strong>
+                    <span class="nav-sep">/</span>
+                    <a href="../COMM.html">EN</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="row">
+            <div class="col-6">
+                <div class="m2">
+                    <img src="../images/COMM.png" alt="Dokumentace projektu Spontaneous Community" style="width: 100%; display: block; margin: 0 auto 1rem auto;">
+                </div>
+
+                <div class="m4">
+                    <br>
+                    <img src="../images/COMM9.png" alt="Dokumentace projektu Spontaneous Community">
+                    <img src="../images/COMM11.png" alt="Dokumentace projektu Spontaneous Community">
+                    <img src="../images/COMM12.png" alt="Dokumentace projektu Spontaneous Community">
+                </div>
+
+                <div class="m6">
+                    <br>
+                    <img src="../images/COMMM.png" alt="Dokumentace projektu Spontaneous Community">
+                </div>
+
+                <div class="m7">
+                    <br>
+                    <p class="caption">2025<br> Projekt vznikl pod vedením Kristien Ring, Dipl.Ing. Architektin, Ing. arch. Adely Šoborové a Ing. arch. Anny Kotlabové.</p>
+                    <br>
+                </div>
+            </div>
+
+            <div class="col-6">
+                <div class="m1">
+                    <br>
+                    <p>
+                        Tento ateliérový projekt se zabývá územím Kraví hory v Brně. Analyzuje jeho současný stav, pojmenovává problematické aspekty a poukazuje na hodnotu tamní tvůrčí komunity. Práce hledá východiska pro zásahy do území a navrhuje první zásadní kroky k jeho oživení, podpoře sociálních interakcí a posílení komunitního života.
+                    </p>
+                    <br>
+                </div>
+
+                <div class="m3">
+                    <p><strong>Tvůrčí komunita</strong></p>
+                    <br>
+                    <p>
+                        Tvůrčí komunity často vznikají spontánně. Je důležité je zachovávat a v případě potřeby podporovat. V tomto případě hrozba zániku místní komunitu stmelila a odhalila její hodnotu.
+                    </p>
+                    <br>
+                    <p>
+                        Vytvářením prostorů pro vzájemné setkávání a otevřením území veřejnosti získávají umělci možnost představovat svou tvorbu a navazovat kontakt s širším publikem.
+                    </p>
+                    <br>
+                    <p>
+                        Projekt zkoumá nedostatečně využité území v blízkosti centra města, které navzdory výraznému prostorovému potenciálu zůstává fyzicky i sociálně izolované. Jeho jádrem je spontánně vzniklá tvůrčí komunita, jejíž existence ukázala hodnotu místa a význam zachování podobných křehkých ekosystémů.
+                    </p>
+                    <br>
+                    <p>
+                        Návrh pojmenovává první nezbytné kroky k oživení území. Prodloužením osy parku do areálu se obnovuje jeho vazba na širší městský kontext. Odstranění bariér mezi objekty umožňuje proměnit mezilehlé prostory ve sdílená a živá místa. Lepší prostupnost, nové průchody a možnost pohybu kolem budov podporují sociální interakce a viditelnost dění.
+                    </p>
+                    <br>
+                    <p>
+                        Pozvolný přechod od veřejného k soukromému prostoru umožňuje posílit komunitu, aniž by zásah narušil stávající atmosféru. Namísto rozsáhlých změn pracuje projekt s přesně cílenými prostorovými úpravami, které umožňují propojení, lepší přístupnost a společné užívání.
+                    </p>
+                    <br>
+                    <p><strong>Principy návrhu</strong></p>
+                    <br>
+                    <p>
+                        Návrh vychází z několika klíčových principů: zlepšení pohybu kolem budov, zvýšení prostupnosti pomocí nových průchodů, oživení prostorů mezi objekty a vytvoření pozvolného přechodu od veřejných k soukromým částem.
+                    </p>
+                    <br>
+                    <p>
+                        Práce se stávajícím konstrukčním modulem zajišťuje proveditelnost návrhu, zatímco minimální prostorové zásahy umožňují území dále se rozvíjet, aniž by ztratilo svou identitu.
+                    </p>
+                </div>
+
+                <div class="m5">
+                    <br>
+                    <img src="../images/COMM5.png" alt="Dokumentace projektu Spontaneous Community">
+                    <img src="../images/COMM1.png" alt="Dokumentace projektu Spontaneous Community">
+                    <img src="../images/COMM2.png" alt="Dokumentace projektu Spontaneous Community">
+                    <img src="../images/COMM3.png" alt="Dokumentace projektu Spontaneous Community">
+                </div>
+            </div>
+        </div> </div> <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Zvětšený obrázek projektu">
+        <span class="next" onclick="changeImage(1)">&#10095;</span>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let currentImageIndex = 0;
+            // Výběr všech obrázků uvnitř sloupců
+            const images = Array.from(document.querySelectorAll('.col-6 img'));
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+
+            images.forEach((img, index) => {
+                img.style.cursor = 'pointer';
+                img.onclick = () => {
+                    currentImageIndex = index;
+                    openLightbox();
+                };
+            });
+
+            function openLightbox() {
+                lightbox.style.display = 'flex';
+                lightboxImg.src = images[currentImageIndex].src;
+            }
+
+            window.closeLightbox = function() {
+                lightbox.style.display = 'none';
+            }
+
+            window.changeImage = function(step) {
+                currentImageIndex += step;
+                if (currentImageIndex >= images.length) currentImageIndex = 0;
+                if (currentImageIndex < 0) currentImageIndex = images.length - 1;
+                lightboxImg.src = images[currentImageIndex].src;
+            }
+
+            lightbox.onclick = (e) => {
+                if (e.target === lightbox) closeLightbox();
+            };
+
+            document.addEventListener('keydown', (e) => {
+                if (lightbox.style.display === 'flex') {
+                    if (e.key === "ArrowLeft") changeImage(-1);
+                    if (e.key === "ArrowRight") changeImage(1);
+                    if (e.key === "Escape") closeLightbox();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

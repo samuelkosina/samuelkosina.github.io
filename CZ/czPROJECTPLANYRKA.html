@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail projektu – Cars are residents. People are visitors. Space must follow.</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+    <div class="container">
+        <div class="nav-spacer"></div> 
+
+        <header class="row">
+            <div class="col-6"><a href="czindex.html">← Zavřít projekt</a></div>
+
+            <!-- ZMĚNĚNO: přidán flex, aby byl přepínač vpravo -->
+            <div class="col-6 col-right" style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div style="text-align: left;">
+                    <b> Cars are residents. People are visitors. Space must follow.</b> <br>
+                    <span class="caption">001 | 2025</span>
+                </div>
+
+                <!-- PŘIDÁNO: přepínač CZ / EN -->
+                <div class="nav-lang" style="display: flex; align-items: center; gap: 0.35rem;">
+                    <strong>CZ</strong>
+                    <span class="nav-sep">/</span>
+                    <a href="../PROJECTPLANYRKA.html">EN</a>
+                </div>
+            </div>
+        </header>
+
+       <div class="row">
+    <div class="col-6">
+       <div class="m2">
+       
+          <img src="../images/PLANYRKA1.png" alt="Dokumentace projektu na Planýrce">
+      
+              <img src="../images/PLANYRKA23.png" alt="Dokumentace projektu na Planýrce">
+
+              <img src="../images/PLANYRKA45.png" alt="Dokumentace projektu na Planýrce">
+      
+              <img src="../images/PLANYRKA67.png" alt="Dokumentace projektu na Planýrce">
+      
+              <img src="../images/PLANYRKA8.png" alt="Dokumentace projektu na Planýrce">
+              </div>
+     <div class="m4">
+        <p class="caption">2025/26<br> Projekt vznikl pod vedením MgA. Marka Hlavičky a Ing. arch. Kateřiny Singer. </p> <br>
+    </div>
+</div>
+    <div class="col-6">
+        <div class="m1">
+        <br>
+      <p>
+    Cílem projektu je změnit způsob, jakým lidé vnímají a využívají opomíjená městská území, prostřednictvím drobných, specifických architektonických intervencí, které zdůrazňují skryté kvality a hodnotu „divokých“ prostorů ve městě. Projekt reaguje na zadání pro lokalitu Planýrka v západní části Brna a zaměřuje se na oživení těchto zapomenutých míst. Zásadním problémem je, že území zcela dominují zaparkované automobily, které zabírají cenný prostor a znemožňují sociálním skupinám i místním komunitám využívat veřejná prostranství. Návrh definuje strategii dočasného užívání a nového využití prostoru s cílem aktivně získat zpět místa vyhrazená automobilům.
+</p>
+
+<br>
+
+<p>
+    Namísto trvalého řešení či pevně stanovené alternativy pracuje projekt s dočasnou přítomností a přivlastňováním si prostoru. Intervence prostor nepřetvářejí od základů, ale vstupují do jeho stávajících podmínek a umožňují, aby se rozvíjelo každodenní užívání, reakce a vyjednávání. Prací v měřítku parkovací infrastruktury a opětovným využíváním stávajících materiálů se intervence stává výzkumnou metodou – zkoumá, jak prostor reaguje, když je jeho dominantní logika v městské divočině Planýrky na okamžik narušena.
+</p>
+</div>
+        <p>
+            <br>
+</p><div class="m3">
+            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; margin-top: 20px;">
+    <iframe 
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+        src="https://www.youtube.com/embed/OQydVps_G40" 
+        title="Cars are residents. People are visitors. Space must follow." 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen>
+    </iframe>
+</div>
+        <br>
+             <p>Tento objekt je skateovatelný prvek vytvořený z opětovně použitých kovových vzduchotechnických rozvodů. Úpravou a novým propojením jejich původních spojů se průmyslové díly proměňují v propracovanou hranu pro skateboarding. Objekt funguje jako fyzický návrh, který doplňuje teoretickou a video tvorbu a převádí její témata do hmotné podoby.</p>
+        <br>
+              <img src="../images/PLANYRKAOBJEKT.png" alt="Objekt pro skateboarding na Planýrce">
+         <img src="../images/PLANRKOBJEKT1.png" alt="Dokumentace projektu na Planýrce">
+         <img src="../images/PLANYRKAPLAKAT1.jpg" alt="Projektový plakát Planýrka">
+   
+   <em>
+            Na základě této práce jsem připravil workshopy a podílel se na nich. Převádějí kritická pozorování do dočasných architektonických zásahů a alternativních forem užívání prostoru.
+        </em>    
+        <br> 
+        <a href="czPLANYRKAworkshop.html" class="project-link">PROJEKT 1</a>
+
+</div>
+    </div>
+</div>
+        </div>
+    
+   <div id="lightbox" class="lightbox">
+    <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+    <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Zvětšený obrázek projektu">
+    <span class="next" onclick="changeImage(1)">&#10095;</span>
+</div>
+
+<script>
+    let currentImageIndex = 0;
+    const images = Array.from(document.querySelectorAll('.col-6 img'));
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    // Otevření lightboxu na konkrétním obrázku
+    images.forEach((img, index) => {
+        img.onclick = () => {
+            currentImageIndex = index;
+            openLightbox();
+        };
+    });
+
+    function openLightbox() {
+        lightbox.style.display = 'flex';
+        lightboxImg.src = images[currentImageIndex].src;
+    }
+
+    function closeLightbox() {
+        lightbox.style.display = 'none';
+    }
+
+    function changeImage(step) {
+        currentImageIndex += step;
+        // Loop: pokud jsme na konci, jdi na začátek a naopak
+        if (currentImageIndex >= images.length) currentImageIndex = 0;
+        if (currentImageIndex < 0) currentImageIndex = images.length - 1;
+        
+        lightboxImg.src = images[currentImageIndex].src;
+    }
+
+    // Zavření kliknutím mimo obrázek
+    lightbox.onclick = (e) => {
+        if (e.target === lightbox) closeLightbox();
+    };
+
+    // Podpora klávesnice (šipky a Esc)
+    document.addEventListener('keydown', (e) => {
+        if (lightbox.style.display === 'flex') {
+            if (e.key === "ArrowLeft") changeImage(-1);
+            if (e.key === "ArrowRight") changeImage(1);
+            if (e.key === "Escape") closeLightbox();
+        }
+    });
+</script>
+</body>
+</html>
