@@ -181,37 +181,40 @@ header.header a:nth-child(3), .header-content a:nth-child(3) { justify-self: end
     .dual-scroll-container { display: grid; grid-template-columns: 1fr; height: auto; overflow: visible; }
     .scroll-column { display: contents; }
     
-    /* DEFINICE POŘADÍ NA MOBILU (UPDATED) */
+   /* DEFINICE POŘADÍ NA MOBILU (UPDATED) */
 
-    /* 1. Cars... (Levý sloupec, 1. projekt) */
-    .scroll-column:first-child .project-item:nth-child(1) { order: 1; } 
+    /* 1. Cars... */
+    .scroll-column:first-child .project-item:nth-child(1) { order: 1; }
 
-    /* 2. Palimpsest (Pravý sloupec, 1. projekt) */
-    .scroll-column:last-child  .project-item:nth-child(1) { order: 2; } 
+    /* 2. Palimpsest */
+    .scroll-column:last-child  .project-item:nth-child(1) { order: 2; }
 
-    /* 3. Home, not a Home (Levý sloupec, 2. projekt) */
-    .scroll-column:first-child .project-item:nth-child(2) { order: 3; } 
+    /* 3. Home, not a Home */
+    .scroll-column:first-child .project-item:nth-child(2) { order: 3; }
 
-    /* 4. Home, not an Institution (Levý sloupec, 3. projekt) */
-    .scroll-column:first-child .project-item:nth-child(3) { order: 4; } 
+    /* 4. Home, not an Institution */
+    .scroll-column:first-child .project-item:nth-child(3) { order: 4; }
 
-    /* 5. Urban Forensics (Pravý sloupec, 2. projekt) */
-    .scroll-column:last-child  .project-item:nth-child(2) { order: 5; } 
+    /* 5. Urban Forensics */
+    .scroll-column:last-child  .project-item:nth-child(2) { order: 5; }
 
-    /* 6. Infame Radio (Pravý sloupec, 3. projekt) */
+    /* 6. Infame Radio */
     .scroll-column:last-child  .project-item:nth-child(3) { order: 6; }
 
-    /* 7. Hanoi House (Levý sloupec, 4. projekt) */
+    /* 7. Workshops Planyrka */
     .scroll-column:first-child .project-item:nth-child(4) { order: 7; }
 
-    /* 8. Scenic Design (Pravý sloupec, 4. projekt) */
+    /* 8. experiments */
     .scroll-column:last-child  .project-item:nth-child(4) { order: 8; }
 
-    /* 9. Spontaneous Community (Levý sloupec, 5. projekt) */
-    .scroll-column:first-child .project-item:nth-child(5) { order: 9; }
+    /* 9. Scenic Design */
+    .scroll-column:last-child  .project-item:nth-child(5) { order: 9; }
 
-    /* 10. Home Office / Fallback (Pravý sloupec, 5. projekt) */
-    .scroll-column:last-child  .project-item:nth-child(5) { order: 10; }
+    /* 10. Spontaneous Community (second from bottom) */
+    .scroll-column:first-child .project-item:nth-child(6) { order: 10; }
+
+    /* 11. Hanoi House (last) */
+    .scroll-column:first-child .project-item:nth-child(5) { order: 11; }
 
     /* OPRAVA DETAILU PROJEKTU */
     .project-detail-page .row {
