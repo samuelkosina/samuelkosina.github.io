@@ -181,40 +181,41 @@ header.header a:nth-child(3), .header-content a:nth-child(3) { justify-self: end
     .dual-scroll-container { display: grid; grid-template-columns: 1fr; height: auto; overflow: visible; }
     .scroll-column { display: contents; }
     
-   /* DEFINICE POŘADÍ NA MOBILU (UPDATED) */
-
-    /* 1. Cars... */
+/* 1. Cars... */
     .scroll-column:first-child .project-item:nth-child(1) { order: 1; }
 
     /* 2. Palimpsest */
     .scroll-column:last-child  .project-item:nth-child(1) { order: 2; }
 
-    /* 3. Home, not a Home */
-    .scroll-column:first-child .project-item:nth-child(2) { order: 3; }
+    /* 3. Artificial Entities (right behind Palimpsest on mobile) */
+    .scroll-column:last-child  .project-item:nth-child(2) { order: 3; }
 
-    /* 4. Home, not an Institution */
-    .scroll-column:first-child .project-item:nth-child(3) { order: 4; }
+    /* 4. Home, not a Home */
+    .scroll-column:first-child .project-item:nth-child(2) { order: 4; }
 
-    /* 5. Urban Forensics */
-    .scroll-column:last-child  .project-item:nth-child(2) { order: 5; }
+    /* 5. Home, not an Institution */
+    .scroll-column:first-child .project-item:nth-child(3) { order: 5; }
 
-    /* 6. Infame Radio */
+    /* 6. Urban Forensics */
     .scroll-column:last-child  .project-item:nth-child(3) { order: 6; }
 
-    /* 7. Workshops Planyrka */
-    .scroll-column:first-child .project-item:nth-child(4) { order: 7; }
+    /* 7. Infame Radio */
+    .scroll-column:last-child  .project-item:nth-child(4) { order: 7; }
 
-    /* 8. experiments */
-    .scroll-column:last-child  .project-item:nth-child(4) { order: 8; }
+    /* 8. Workshops Planyrka */
+    .scroll-column:first-child .project-item:nth-child(4) { order: 8; }
 
-    /* 9. Scenic Design */
+    /* 9. experiments */
     .scroll-column:last-child  .project-item:nth-child(5) { order: 9; }
 
-    /* 10. Spontaneous Community (second from bottom) */
-    .scroll-column:first-child .project-item:nth-child(6) { order: 10; }
+    /* 10. Scenic Design */
+    .scroll-column:last-child  .project-item:nth-child(6) { order: 10; }
 
-    /* 11. Hanoi House (last) */
-    .scroll-column:first-child .project-item:nth-child(5) { order: 11; }
+    /* 11. Spontaneous Community (second from bottom) */
+    .scroll-column:first-child .project-item:nth-child(6) { order: 11; }
+
+    /* 12. Hanoi House (last) */
+    .scroll-column:first-child .project-item:nth-child(5) { order: 12; }
 
     /* OPRAVA DETAILU PROJEKTU */
     .project-detail-page .row {
